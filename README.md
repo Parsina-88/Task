@@ -25,10 +25,4 @@ The main purpose of this project is to strengthen Python programming skills, imp
 
 Project Status
 
-🚀In Progress
-
-This project is actively under development. I'm continuously improving its features, exploring new ideas, and strengthening my Python programming skills. More updates and improvements are coming soon!
-
-Feedback
-
-Feedback and suggestions for code improvement are welcome.
+This project is now completed. It was built as part of my Python programming journey, and I'm continuously working on improving my skills by exploring new ideas and strengthening my coding abilities. Feedback and suggestions for code improvement are always welcome.
